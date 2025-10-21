@@ -1,0 +1,19 @@
+# Página web de una papelería
+
+Proyecto escolar desarrollado en PHP y MySQL que simula una tienda en línea de una papelería.  
+Permite visualizar productos por categorías, agregarlos al carrito y simular una compra ingresando un correo de contacto.  
+Fue creado como práctica de desarrollo web dinámico y manejo de bases de datos en la preparatoria.
+
+## Descripción del proyecto
+El sistema permite a los usuarios:
+- Ver productos organizados por categoría.  
+- Agregar y eliminar artículos del carrito.  
+- Simular un pago ingresando su correo de contacto.  
+- Registrar las ventas en la base de datos.  
+
+## Tecnologías
+- XAMPP
+- PHP
+- MySQL
+- CSS y Bootstrap
+
